@@ -47,7 +47,7 @@ jobs:
           fi
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
           test -s "$KEYSTORE_PATH"
-              - name: Verify keystore store password
+       - name: Verify keystore store password
          run: |
           if keytool -list -keystore "$KEYSTORE_PATH" -storepass "$STORE_PASSWORD" >/dev/null 2>&1; then
             echo "STORE_PASSWORD accepted."
