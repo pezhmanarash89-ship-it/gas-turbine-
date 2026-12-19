@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">آکادمی توربین گازی</string>
+    <string name="app_name_en">Gas Turbine Academy</string>
+    <string name="app_tagline">از شناخت اجزا تا تسلط بر بهره‌برداری و عیب‌یابی</string>
+    <string name="educational_disclaimer">این اپلیکیشن صرفاً یک ابزار آموزشی است و جایگزین دستورالعمل‌های سازنده، روش‌های ایمنی سایت یا قضاوت مهندسی متخصص نیست.</string>
+</resources>

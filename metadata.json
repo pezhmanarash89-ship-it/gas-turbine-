@@ -1,0 +1,6 @@
+{
+  "name": "آکادمی توربین گازی",
+  "description": "آکادمی تخصصی آموزش تعاملی توربین‌های گازی صنعتی با مدل سه‌بعدی، انیمیشن چرخه برایتون، عیب‌یابی، شبیه‌ساز و آزمون‌های مهندسی (آفلاین).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
