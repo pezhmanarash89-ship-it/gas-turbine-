@@ -45,16 +45,17 @@ jobs:
             echo "One or more signing secrets are missing."
             exit 1
           fi
-          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+                    printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
           test -s "$KEYSTORE_PATH"
-       - name: Verify keystore store password
-         run: |
+
+      - name: Verify keystore store password
+        run: |
           if keytool -list -keystore "$KEYSTORE_PATH" -storepass "$STORE_PASSWORD" >/dev/null 2>&1; then
             echo "STORE_PASSWORD accepted."
           else
             echo "STORE_PASSWORD rejected or keystore unreadable."
             exit 1
-          fi  
+          fi
 
       - name: Build release APK
         run: |
